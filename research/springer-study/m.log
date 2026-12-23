@@ -1,0 +1,24 @@
+Traceback (most recent call last):
+  File "C:\Users\sayal\.t3\projects\guardianai\research\springer-study\m_live_rewrite.py", line 35, in <module>
+    found = list(pool.map(edit, jobs))
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Program Files\Python311\Lib\concurrent\futures\_base.py", line 619, in result_iterator
+    yield _result_or_cancel(fs.pop())
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Program Files\Python311\Lib\concurrent\futures\_base.py", line 317, in _result_or_cancel
+    return fut.result(timeout)
+           ^^^^^^^^^^^^^^^^^^^
+  File "C:\Program Files\Python311\Lib\concurrent\futures\_base.py", line 456, in result
+    return self.__get_result()
+           ^^^^^^^^^^^^^^^^^^^
+  File "C:\Program Files\Python311\Lib\concurrent\futures\_base.py", line 401, in __get_result
+    raise self._exception
+  File "C:\Program Files\Python311\Lib\concurrent\futures\thread.py", line 58, in run
+    result = self.fn(*self.args, **self.kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\sayal\.t3\projects\guardianai\research\springer-study\m_live_rewrite.py", line 22, in edit
+    return haiku(SYSTEM, {'messages': [{'n': n, 'message': t} for n, t in enumerate(job['texts'])]}, check)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\sayal\.t3\projects\guardianai\research\springer-study\p2_common.py", line 24, in haiku
+    raise RuntimeError(f'{type(last).__name__}: {str(last)[:200]}')
+RuntimeError: RuntimeError: You've hit your 5-hour limit · resets 4:40pm (Asia/Kolkata)
